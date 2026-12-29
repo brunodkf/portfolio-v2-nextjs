@@ -7,8 +7,8 @@ export const siteConfig = {
   social: {
     linkedin: 'https://www.linkedin.com/in/brunodkf/',
     github: 'https://github.com/brunodkf',
-    instagram: 'https://www.instagram.com/_devbruno',
-    whatsapp: 'https://api.whatsapp.com/send?phone=5521971564659',
+    instagram: 'https://www.instagram.com/brunodkf/',
+    whatsapp: 'https://wa.me/5521971564659?text=Olá%2C%20Bruno!%20Encontrei%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.%0A%0ATenho%20interesse%20em%20conhecer%20melhor%20seu%20trabalho%20e%20entender%20como%20podemos%20trabalhar%20juntos.',
   },
 } as const;
 
